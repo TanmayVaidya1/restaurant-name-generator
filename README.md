@@ -42,6 +42,18 @@ streamlit run main.py
 
 On Windows using PowerShell or CMD the same command works; Streamlit will open a browser window (or show a local URL).
 
+**Screenshot**
+
+Save the attached screenshot image to the project in the path `assets/screenshot.png` (create the `assets/` folder if it doesn't exist). The README will load the image at that location. Example file path:
+
+```
+assets/screenshot.png
+```
+
+Embed preview (will display when `assets/screenshot.png` exists):
+
+![App screenshot](assets/screenshot.png)
+
 **Files**
 - `main.py`: Streamlit UI and app entrypoint
 - `langchain_helper.py`: LLM-related helper that generates the restaurant name and menu items
